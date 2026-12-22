@@ -1,0 +1,5 @@
+PRF:: run #1 called with (4):
+PRF::     entered recursive call with (3)
+PRF::     entered recursive call with (2)
+PRF::     entered recursive call with (1)
+PRF::   call to function returned with 24

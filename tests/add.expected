@@ -1,0 +1,4 @@
+PRF:: run #1 called with (2, 3):
+PRF::   call to function returned with 5
+PRF:: run #2 called with (-4, 1):
+PRF::   call to function returned with -3
