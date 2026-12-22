@@ -2,7 +2,7 @@
 
 A command-line debugger for Linux on x86-64, written in C with `ptrace`. Give it a program and the name of a function, and it prints the arguments and the return value of every call to that function while the program runs. The program needs no changes.
 
-Built by Ariel Adler ([Ari-9220](https://github.com/Ari-9220)) and Gil ([gil7s](https://github.com/gil7s)) for the Computer Organization and Programming course at the Technion (spring 2026).
+Built by Ariel Adler ([Ari-9220](https://github.com/Ari-9220)) and Gil ([Gil-Shahar](https://github.com/Gil-Shahar)) for the Computer Organization and Programming course at the Technion (spring 2026).
 
 ## Example
 
